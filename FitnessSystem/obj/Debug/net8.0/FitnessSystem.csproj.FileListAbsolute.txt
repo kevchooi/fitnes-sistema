@@ -1,0 +1,14 @@
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/bin/Debug/net8.0/FitnessSystem
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/bin/Debug/net8.0/FitnessSystem.deps.json
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/bin/Debug/net8.0/FitnessSystem.runtimeconfig.json
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/bin/Debug/net8.0/FitnessSystem.dll
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/bin/Debug/net8.0/FitnessSystem.pdb
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/FitnessSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/FitnessSystem.AssemblyInfoInputs.cache
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/FitnessSystem.AssemblyInfo.cs
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/FitnessSystem.csproj.CoreCompileInputs.cache
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/FitnessSystem.dll
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/refint/FitnessSystem.dll
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/FitnessSystem.pdb
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/FitnessSystem.genruntimeconfig.cache
+/home/dani/RiderProjects/FitnessSystem/FitnessSystem/obj/Debug/net8.0/ref/FitnessSystem.dll
